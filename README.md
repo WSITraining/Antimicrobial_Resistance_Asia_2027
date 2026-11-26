@@ -5,29 +5,57 @@
 🧬 [Wellcome Sanger Institute](https://www.sanger.ac.uk/) <br>
 🧑‍💻 [Scientific Training and Events Website](https://coursesandconferences.wellcomeconnectingscience.org/)
 
-Add one line description of the course (the same needs to be added on the right side of the page in the description)
+Learn how whole-genome sequencing and bioinformatics can be used to understand AMR
 
 ### Summary
 
-Add text here
+Antimicrobial resistance (AMR) is a global public health emergency and threatens the safe delivery of modern medical care. Tackling AMR depends on strong regional expertise to monitor its emergence and spread, and to turn genomic evidence into action.
+
+In collaboration with the Philippine Genome Center (PGC), the University of the Philippines, the Research Institute for Tropical Medicine (RITM) and the Asia Pathogen Genomics Initiative (Asia PGI), we are pleased to announce our 2027 training course in AMR genomics and bioinformatics in Asia. This course is based on previous courses run in Africa and Asia, and includes an integrated workshop focusing on advancing AMR training and regional capacity strengthening and collaboration.
 
 ### Target Audience
 
-Add text here
+This course is open to participants based in Asia who are actively engaged in, or about to start, AMR research or practice. This may include work in diagnostic or antimicrobial stewardship, infection prevention and control, surveillance, or the development of AMR policy.
+
+We welcome applicants from microbiology, bioinformatics, clinical training, laboratory science, and human, animal or environmental health backgrounds. Applicants may be postgraduate researchers, clinical trainees, postdoctoral scientists, senior technicians or research assistants.
 
 ### Learning outcomes
 
-Add text here
+After completing this course, you will be able to:
+
+- Explain resistance mechanisms, genotype–phenotype relationships and how genomic evidence contributes to clinical, surveillance and research questions.
+- Generate, process and analyse bacterial sequence data, including quality control, assembly, annotation, resistance characterisation, typing and phylogenetics.
+- Compare sequencing and analysis methods against scientific purpose, data quality, limitations and available resources.
+- Combine genomic findings with susceptibility, clinical and epidemiological evidence, and interpret them with appropriate uncertainty.
+- Frame questions with colleagues, justify analytical decisions and communicate findings to different audiences.
+- Develop a feasible plan to apply or teach an aspect of the course in your own institution.
 
 ### Programme
 
-Add text here
+The course aims to strengthen expertise and leadership in AMR genomics and bioinformatics across Asia through practical training and regional collaboration. Participants will learn to combine genomic analysis with microbiological, clinical, epidemiological and environmental evidence, taking a One Health perspective, to answer questions relevant to their own settings.
+
+Participants will also develop their ability to lead investigations and train others. Each participant will leave with a practical plan for applying or teaching what they have learned in their own institution. The course also provides and opportunity to build a regional AMR community and lasting collaborations.
+
+The course opens with an interactive workshop and continues with hands-on laboratory and computational training at the Philippine Genome Center. Participants will work through an integrated AMR investigation, from framing the scientific question and choosing methods, through generating and analysing sequence data, to interpreting and applying the findings. The course features a hands-on Oxford Nanopore sequencing practical, short talks, and intensive computational analysis sessions. It ends with an analytical challenge to reinforce learning.
+
+Topics will include:
+
+- Resistance mechanisms and genotype–phenotype relationships
+- Antimicrobial susceptibility testing (AST) and quality assurance
+- Sequencing approaches: short-read, long-read (Oxford Nanopore) and hybrid
+- Quality control, genome assembly and annotation
+- Resistance characterisation and typing
+- Mapping and variant analysis
+- Phylogenetics and metadata integration
+- Genomic surveillance and One Health
+- Metagenomics and other emerging approaches (demonstration and discussion)
+- Applying genomic evidence to stewardship, infection control and policy
 
 ### Course Runs     
 
 | Course Date | Course Title | Location |Citation DOI |
 |-------------|--------------|----------|-------------|
-| Add Course Run Dates  | [Add Course Run Title](Add Github Repository link) | Location|Citation DOI |
+| 21–27 August 2027  | [Antimicrobial Resistance Genomics and Bioinformatics - Asia](https://coursesandconferences.wellcomeconnectingscience.org/event/antimicrobial-resistance-genomics-and-bioinformatics-asia-20270821/) | Philippine Genome Center, the Philippines | Citation DOI |
 
 ******
 
