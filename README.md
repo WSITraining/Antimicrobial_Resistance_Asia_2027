@@ -51,6 +51,24 @@ Topics will include:
 - Metagenomics and other emerging approaches (demonstration and discussion)
 - Applying genomic evidence to stewardship, infection control and policy
 
+**Course Instructors**      
+
+- [Instructor Full Name](Add link), Add Affliation here
+- [Instructor Full Name](Add link), Add Affliation here
+
+**Scientific Training and Events - Wellcome Sanger Institute Team**
+
+- [Michelle Bishop](https://www.linkedin.com/in/mbishopgened/), Associate Director of Learning and Training at Scientific Training and Events 
+- [Alice Matimba](https://www.linkedin.com/in/alice-matimba-8805177/), Head of Learning Design and Delivery
+- [Liã Barbara Arruda](https://www.linkedin.com/in/libarbara/), Education Developer
+- [Monica Abrudan](https://www.linkedin.com/in/monica-abrudan-09bb34a/), Education Developer
+- [Andy Mains](https://www.linkedin.com/in/andy-mains-48668b1a3/), Education Developer
+- [Isabela Malta](https://www.linkedin.com/in/isabela-malta-754503162/), Learning and Community Developer
+- [Martin Aslett](https://www.linkedin.com/in/martinaslett/), Informatics Training Lead 
+- [Vaishnavi Vikas Gangadhar](https://www.linkedin.com/in/vaishnavi-gangadhar/), Informatics Technical Developer
+- [Cassandra Soo](https://www.linkedin.com/in/cassandra-claire-soo-b3783277/), Laboratory Training Lead
+- [Christopher Adamson](https://www.linkedin.com/in/chris-adamson-profile/), Laboratory Technical and Operations Developer
+
 ### Course Runs     
 
 | Course Date | Course Title | Location |Citation DOI |
